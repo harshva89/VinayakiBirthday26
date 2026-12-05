@@ -61,3 +61,4 @@ main{position:relative;z-index:1}.page-doodles{position:absolute;z-index:0;inset
 .gift-orbit{height:620px}
 @media(max-width:700px){.gift-orbit{height:590px}}
 @media(max-width:360px){.gift-orbit{height:560px}}
+.open-button-secondary,.open-button-secondary:visited{margin-top:10px;color:#684759;background:#fff8fb;border:1px solid #d8a0b4;animation-delay:3.35s}.open-button-secondary:hover{color:#fff;background:#7a4b63}
